@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects by Samira Siddiqua</title>
+<meta name="description" content="shipped and open-source pull requests by Samira Siddiqua.">
+<link rel="canonical" href="https://samirasiddiqua.com/projects">
+<meta property="og:title" content="Projects by Samira Siddiqua">
+<meta property="og:description" content="shipped and open-source pull requests by Samira Siddiqua.">
+<meta property="og:url" content="https://samirasiddiqua.com/projects">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8' fill='%23111'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a></nav>
+
+<h1>Projects</h1>
+
+<h2 id="shipped">shipped</h2>
+<p>A release safety pipeline: tests gate PRs, monitoring catches what slips through.</p>
+<ul class="notes">
+<li><strong>Before merge.</strong> Playwright browser and API tests run on every pull request. It can&rsquo;t be merged unless they pass.</li>
+<li><strong>After deploy.</strong> If a bug reaches production, PostHog records the error and shows how many users hit it.</li>
+<li><strong>When it breaks.</strong> A feature flag turns the affected feature off without a redeploy.</li>
+</ul>
+<p>Shown on a fork of the RealWorld (Conduit) app. I added the bug on purpose to show the whole flow.</p>
+<p><a href="https://drive.google.com/file/d/1v7qBgvf3JRfvGiZAzBFEA4JNhXdWhxlM/view?usp=sharing">Watch the demo</a> &middot; <a href="https://shipped-sage.vercel.app">Live app</a> &middot; <a href="https://github.com/samirasidd/shipped">Code</a></p>
+
+<h2 id="open-source">Open source</h2>
+<h3>Pangolin</h3>
+<p>The project&rsquo;s test workflow wasn&rsquo;t running its existing unit tests. I added that step, with a small import fix. <a href="https://github.com/fosrl/pangolin/pull/3971">Merged pull request</a></p>
+<h3>Akaunting</h3>
+<p>Added regression coverage to check that invoices keep the tax rate they were charged at after that rate changes. Covers inclusive, fixed, compound and withholding taxes, beyond the existing normal-tax tests. <a href="https://github.com/akaunting/akaunting/pull/3416">Merged pull request</a></p>
+<h3>Beacon</h3>
+<p>Some unlabeled Postman, Docker Hub and Supabase tokens could pass through unredacted. I added rules to catch them. <a href="https://github.com/Asymptote-Labs/agent-beacon/pull/1242">Merged pull request</a></p>
+
+<footer>
+<p><a href="mailto:samira.siddiqua@gmail.com">samira.siddiqua@gmail.com</a></p>
+<p><a href="https://github.com/samirasidd">GitHub</a> &middot; <a href="https://www.linkedin.com/in/samira-siddiqua/">LinkedIn</a></p>
+</footer>
+</main>
+</body>
+</html>
